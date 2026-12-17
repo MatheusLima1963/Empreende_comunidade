@@ -1,0 +1,28 @@
+EMPREENDER COMUNIDADE — VERSÃO HTML, CSS E JAVASCRIPT
+
+COMO ABRIR
+1. Extraia a pasta Empreende_Comunidade_HTML.
+2. Abra o arquivo index.html no navegador (Chrome, Edge ou Firefox).
+3. Não precisa instalar PHP, MySQL, XAMPP ou servidor para testar.
+
+ACESSO ADMINISTRATIVO DE DEMONSTRAÇÃO
+E-mail: admin@empreende.com
+Senha: Admin@2026
+
+CONTA DE PARTICIPANTE DE DEMONSTRAÇÃO
+E-mail: cliente@empreende.com
+Senha: Cliente@2026
+
+O QUE FOI MANTIDO
+- Página inicial, apresentação do projeto e conteúdos de aprendizagem.
+- Vitrine pública com pesquisa, filtro e página individual do negócio.
+- Cadastro e login de empreendedores.
+- Área do empreendedor para cadastrar, editar e excluir negócios.
+- Envio de imagem, autorização de WhatsApp e status pendente/aprovado/oculto.
+- Administração com painel, aprovação/ocultação/exclusão de negócios e gestão de participantes.
+- Identidade visual, CSS e imagens originais.
+
+IMPORTANTE SOBRE A MIGRAÇÃO
+Esta versão usa localStorage do navegador como armazenamento local. Os cadastros e alterações ficam somente no navegador e no dispositivo em que foram feitos; não existe banco de dados compartilhado entre visitantes. O login em JavaScript não é seguro para produção, e as credenciais de demonstração ficam visíveis no código. Para um sistema real publicado na internet, autenticação, permissões, uploads e dados pessoais precisam de um backend/API e banco de dados. HTML/CSS/JS puros, sem servidor, não substituem com segurança o PHP + MySQL.
+
+Os arquivos originais PHP e SQL foram substituídos nesta versão por index.html e assets/js/app.js. O CSS e as imagens foram preservados.
